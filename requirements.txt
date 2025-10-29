@@ -1,0 +1,7 @@
+streamlit
+speechrecognition
+gtts
+sounddevice
+wavio
+pydub
+
